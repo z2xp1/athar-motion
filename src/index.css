@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-deep: #08090d;
+  --bg-panel: #11131a;
+  --bg-card: #181b24;
+  --accent-gold: #c8a45d;
+  --text-ivory: #f5f2eb;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+  background-color: var(--bg-deep);
+  color: var(--text-ivory);
+  overflow-x: hidden;
+}
+
+/* شريط تمرير أنيق وداكن */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0f15;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2f3d;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c8a45d;
+}
+
+/* تنسيق أشرطة التحكم بالوقت والصدى */
+input[type='range'] {
+  accent-color: #c8a45d;
+  cursor: pointer;
+}
