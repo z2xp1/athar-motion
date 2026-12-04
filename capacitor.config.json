@@ -1,0 +1,9 @@
+{
+  "appId": "com.athar.motion",
+  "appName": "أثر - ATHAR",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#08090D",
+    "allowMixedContent": true
+  }
+}
